@@ -1,0 +1,13 @@
+#SERVER
+HOST=localhost
+NODE_ENV=development
+PORT=3333
+
+#MYSQL
+MYSQL_DB_NAME=gupshup_panel
+MYSQL_DB_USER=
+MYSQL_DB_PASS=
+MYSQL_DB_HOST=127.0.0.1
+
+#MONGODB
+MONGO_CONNECTION=mongodb://localhost:27017/gupshup_panel
